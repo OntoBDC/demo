@@ -1,0 +1,1 @@
+var e=`http://datacenter.app.br/ontology/domain/productivity/taxonomy/type.ttl#`,t=`${e}Task`,n=`${e}Goal`,r=`${e}Milestone`,i=`${e}WorkStream`,a=`ontobdc container --entity task --list`,o=`ontobdc container --entity milestone --list`,s=`ontobdc container --entity goal --tree`,c={[s]:n};export{t as a,i as c,o as i,s as n,a as o,r,c as s,n as t};

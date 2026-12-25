@@ -1,0 +1,1 @@
+var e=`http://datacenter.app.br/ontology/domain/social/taxonomy/type.ttl#`,t=`${e}Conversation`,n=`${e}SocialGroup`,r=`${e}Person`,i=`${e}UniformResourceLocator`,a=`https://github.com/OntoBDC/ontobdc-addon/org.ontobdc.social/ontology/individual/whatsapp.ttl#WhatsAppConversation`;export{a,i,r as n,n as r,t};

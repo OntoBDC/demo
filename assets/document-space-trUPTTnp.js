@@ -1,0 +1,1 @@
+var e=Object.assign({});function t(t){return Object.values(e).map(e=>e.space).find(e=>e.accepts(t))}export{t};

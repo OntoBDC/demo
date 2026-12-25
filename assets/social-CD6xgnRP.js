@@ -1,0 +1,1 @@
+export{t as default}from"./social-CpXGn8lj.js";

@@ -1,0 +1,1 @@
+export{t as default,n as resultTitle}from"./result-CP2_Bben.js";

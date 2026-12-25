@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#181818" />
+    <link rel="icon" type="image/png" href="/assets/logo-system-O0vHocZU.png" />
+    <title>OntoBDC for custom OpenBIM Workflows</title>
+    <style>html,body{background:#181818;margin:0}.boot-splash{color:#a0a0a0;background:#181818;flex-direction:column;justify-content:center;align-items:center;gap:16px;font:14px system-ui,sans-serif;display:flex;position:fixed;inset:0}.boot-splash-text{margin:0}.boot-splash-spinner{border:3px solid #3a3a3a;border-top-color:#1f9fdd;border-radius:50%;width:36px;height:36px;animation:.9s linear infinite boot-splash-spin}@keyframes boot-splash-spin{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.boot-splash-spinner{animation-duration:3s}}</style>
+    <script type="module" crossorigin src="/assets/index-DFmXstAp.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-BZ1Pz5am.js">
+    <link rel="modulepreload" crossorigin href="/assets/event-bus-CCxnOj4M.js">
+    <link rel="modulepreload" crossorigin href="/assets/browser-tmivFPXG.js">
+    <link rel="modulepreload" crossorigin href="/assets/config-BfM9F2Il.js">
+    <link rel="modulepreload" crossorigin href="/assets/container-kind-BIEBpe0b.js">
+    <link rel="modulepreload" crossorigin href="/assets/i18n-CijMT37u.js">
+    <link rel="modulepreload" crossorigin href="/assets/container-repository-Cg9Ob9hD.js">
+    <link rel="modulepreload" crossorigin href="/assets/assistant-work-DfGLqegX.js">
+    <link rel="modulepreload" crossorigin href="/assets/runtime-CmA_oykx.js">
+    <link rel="modulepreload" crossorigin href="/assets/command-rewriter-wooZ5LUc.js">
+    <link rel="modulepreload" crossorigin href="/assets/command-1eb2UUWK.js">
+    <link rel="modulepreload" crossorigin href="/assets/viewport-DDiZNdMO.js">
+    <link rel="modulepreload" crossorigin href="/assets/assistant-message-DErQFVqI.js">
+    <link rel="modulepreload" crossorigin href="/assets/container-format-6QST_d7h.js">
+    <link rel="modulepreload" crossorigin href="/assets/container-origin-DwUTfVyw.js">
+    <link rel="modulepreload" crossorigin href="/assets/container-file-repository-DST2-XI_.js">
+    <link rel="modulepreload" crossorigin href="/assets/storage-Bc286x3t.js">
+    <link rel="modulepreload" crossorigin href="/assets/storage-root-DZk2gyjo.js">
+    <link rel="modulepreload" crossorigin href="/assets/command-line-ix-E7TQd.js">
+    <link rel="modulepreload" crossorigin href="/assets/message-command-BzKsT69P.js">
+    <link rel="modulepreload" crossorigin href="/assets/active-panel-DF1rF7UB.js">
+    <link rel="modulepreload" crossorigin href="/assets/menu-icons-D7-9hCHI.js">
+    <link rel="modulepreload" crossorigin href="/assets/more-menu-CvCVPI0L.js">
+    <link rel="modulepreload" crossorigin href="/assets/session-CPm8Cjx6.js">
+    <link rel="modulepreload" crossorigin href="/assets/theme-B--zU4mO.js">
+    <link rel="modulepreload" crossorigin href="/assets/python-state-DKU2oCeC.js">
+    <link rel="modulepreload" crossorigin href="/assets/view-BVy_sEOd.js">
+    <link rel="modulepreload" crossorigin href="/assets/notice-B49TS_o0.js">
+    <link rel="modulepreload" crossorigin href="/assets/command-cache-DfRaaTsP.js">
+    <link rel="modulepreload" crossorigin href="/assets/python-sync-BREfIuPD.js">
+    <link rel="modulepreload" crossorigin href="/assets/python-DPqPECnR.js">
+    <link rel="modulepreload" crossorigin href="/assets/access-token-xtx0hssz.js">
+    <link rel="modulepreload" crossorigin href="/assets/person-headers-uJtdZZE4.js">
+    <link rel="modulepreload" crossorigin href="/assets/remote-container-repository-hokt_IsI.js">
+    <link rel="modulepreload" crossorigin href="/assets/entity-groups-CbE-al77.js">
+    <link rel="modulepreload" crossorigin href="/assets/entity-repository-iRLnxiQV.js">
+    <link rel="modulepreload" crossorigin href="/assets/container-title-DexLR_Bl.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-CErT7WU7.css">
+  </head>
+  <body>
+    <div id="app"><div class="boot-splash" role="status"><div class="boot-splash-spinner"></div><p class="boot-splash-text" data-i18n="loading"></p></div></div>
+    <script>
+      // The language of the page before the application is loaded, found as the application finds its own
+      // (ontobdc/shared/plugin/i18n): the one the person chose in it, else the first of the languages of the browser that
+      // the page speaks, else English. Keep the languages in step with the locale files of the application.
+      (() => {
+        const M = {
+          en: { loading: 'Loading the application…' },
+          'pt-BR': { loading: 'Carregando a aplicação…' },
+          'es-ES': { loading: 'Cargando la aplicación…' },
+        };
+        const locales = Object.keys(M);
+        const match = (tag) => {
+          const lower = tag.toLowerCase();
+          const base = lower.split('-')[0];
+          return locales.find((locale) => locale.toLowerCase() === lower)
+            ?? locales.find((locale) => locale.toLowerCase() === base)
+            ?? locales.find((locale) => locale.toLowerCase().split('-')[0] === base);
+        };
+        const stored = localStorage.getItem('ontobdc.locale');
+        const locale = locales.includes(stored) ? stored : (navigator.languages.map(match).find(Boolean) ?? 'en');
+        document.documentElement.lang = locale;
+        document.querySelectorAll('[data-i18n]').forEach((element) => { element.textContent = M[locale][element.dataset.i18n]; });
+      })();
+    </script>
+  </body>
+</html>
